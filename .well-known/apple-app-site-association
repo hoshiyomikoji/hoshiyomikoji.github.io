@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [ "9LR3QZ88GL.com.hoshiyomikoji.shibilovers" ],
+        "components": [
+          { "/": "/shibilovers/card*", "comment": "運命の人診断：相性交換カード" }
+        ]
+      }
+    ]
+  }
+}
